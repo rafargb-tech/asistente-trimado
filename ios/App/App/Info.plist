@@ -5,7 +5,7 @@
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>Para calcular tu velocidad con el GPS y compararla con la polar. La ubicación no sale del teléfono. / To compare your GPS speed with the polar. Your location never leaves the phone.</string>
+	<string>Trimado uses your location only when you tap GPS, to work out the boat speed and compare it with the polar. Your location never leaves the phone.</string>
 	<key>CFBundleLocalizations</key>
 	<array><string>es</string><string>en</string><string>fr</string></array>
   <key>CAPACITOR_DEBUG</key>

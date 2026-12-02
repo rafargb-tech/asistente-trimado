@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trimado · Soporte</title>
+<link rel="icon" href="icons/favicon-32.png">
+<style>
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2");font-weight:600}
+:root{--bg:#F3F5F4;--ink:#0D161B;--soft:#4A5A62;--line:#D5DCDD;--acc:#C2185B}
+@media (prefers-color-scheme:dark){:root{--bg:#0D161B;--ink:#E4ECEE;--soft:#9AAAB2;--line:#24323A;--acc:#F2578F}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Plex,system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:32px 16px 64px}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+header img{width:40px;height:40px;border-radius:9px}
+h1{font-size:22px;margin:0;font-weight:600}
+nav{margin-left:auto;display:flex;gap:4px}
+nav button{font:inherit;font-size:14px;background:none;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:4px 10px;cursor:pointer}
+nav button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+h2{font-size:17px;margin:28px 0 6px;font-weight:600}
+p,li{color:var(--soft)}
+p strong{color:var(--ink)}
+.date{font-size:14px;color:var(--soft);margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--acc)}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="icons/icon-192.png" alt="">
+  <h1 id="title">Trimado · Soporte</h1>
+  <nav>
+    <button data-l="es" aria-pressed="true">ES</button>
+    <button data-l="en" aria-pressed="false">EN</button>
+    <button data-l="fr" aria-pressed="false">FR</button>
+  </nav>
+</header>
+
+<section lang="es" data-t="Trimado · Soporte">
+  <p><strong>Trimado te dice cómo ajustar las velas para tu viento y tu barco.</strong> Funciona sin conexión y sin cuenta.</p>
+  <h2>Preguntas frecuentes</h2>
+  <p><strong>¿Dónde se guardan mis barcos?</strong> En tu teléfono. Si desinstalas la app, se borran.</p>
+  <p><strong>El GPS no da velocidad.</strong> Comprueba que diste permiso de ubicación a Trimado en los ajustes del teléfono y que estás al aire libre. La velocidad del GPS es sobre el fondo; con corriente no coincide con la del agua.</p>
+  <p><strong>No oigo la lectura en voz alta.</strong> Sube el volumen multimedia. En iPhone, revisa también el interruptor de silencio.</p>
+  <p><strong>¿Las polares son exactas?</strong> No: son estimaciones a partir de la eslora. Úsalas como referencia.</p>
+  <h2>Contacto</h2>
+  <p>Escríbenos abriendo una incidencia en <a href="https://github.com/rafargb-tech/asistente-trimado/issues">github.com/rafargb-tech/asistente-trimado</a>. Respondemos en español, inglés o francés.</p>
+  <p><a href="privacy.html">Política de privacidad</a></p>
+</section>
+
+<section lang="en" data-t="Trimado · Support" hidden>
+  <p><strong>Trimado tells you how to set your sails for your wind and your boat.</strong> It works offline and with no account.</p>
+  <h2>FAQ</h2>
+  <p><strong>Where are my boats stored?</strong> On your phone. If you uninstall the app, they are deleted.</p>
+  <p><strong>GPS shows no speed.</strong> Check that Trimado has location permission in your phone settings and that you are outdoors. GPS speed is over ground; with current it differs from speed through the water.</p>
+  <p><strong>I can't hear the read-aloud.</strong> Turn up the media volume. On iPhone, also check the silent switch.</p>
+  <p><strong>Are the polars exact?</strong> No: they are estimates based on boat length. Use them as a guide.</p>
+  <h2>Contact</h2>
+  <p>Open an issue at <a href="https://github.com/rafargb-tech/asistente-trimado/issues">github.com/rafargb-tech/asistente-trimado</a>. We answer in English, Spanish or French.</p>
+  <p><a href="privacy.html#en">Privacy policy</a></p>
+</section>
+
+<section lang="fr" data-t="Trimado · Assistance" hidden>
+  <p><strong>Trimado t'indique comment régler tes voiles pour ton vent et ton bateau.</strong> Elle fonctionne hors ligne et sans compte.</p>
+  <h2>Questions fréquentes</h2>
+  <p><strong>Où sont enregistrés mes bateaux ?</strong> Sur ton téléphone. Si tu désinstalles l'app, ils sont effacés.</p>
+  <p><strong>Le GPS n'affiche pas de vitesse.</strong> Vérifie que Trimado a l'autorisation de localisation dans les réglages et que tu es à l'extérieur. La vitesse GPS est une vitesse fond ; avec du courant, elle diffère de la vitesse surface.</p>
+  <p><strong>Je n'entends pas la lecture à voix haute.</strong> Monte le volume multimédia. Sur iPhone, vérifie aussi le bouton silencieux.</p>
+  <p><strong>Les polaires sont-elles exactes ?</strong> Non : ce sont des estimations à partir de la longueur. Utilise-les comme repère.</p>
+  <h2>Contact</h2>
+  <p>Ouvre un ticket sur <a href="https://github.com/rafargb-tech/asistente-trimado/issues">github.com/rafargb-tech/asistente-trimado</a>. Nous répondons en français, anglais ou espagnol.</p>
+  <p><a href="privacy.html#fr">Politique de confidentialité</a></p>
+</section>
+</main>
+<script>
+(function(){
+  var secs=document.querySelectorAll('section[lang]'),btns=document.querySelectorAll('nav button');
+  function set(l){
+    secs.forEach(function(s){s.hidden=s.lang!==l;if(s.lang===l){document.getElementById('title').textContent=s.dataset.t;document.title=s.dataset.t;}});
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false');});
+    document.documentElement.lang=l;
+  }
+  btns.forEach(function(b){b.onclick=function(){set(b.dataset.l);};});
+  var q=(location.hash||'').slice(1),n=(navigator.language||'es').slice(0,2);
+  set(['es','en','fr'].indexOf(q)>-1?q:(['es','en','fr'].indexOf(n)>-1?n:'en'));
+})();
+</script>
+</body>
+</html>

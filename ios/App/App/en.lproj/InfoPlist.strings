@@ -1,0 +1,2 @@
+/* Texto del permiso de ubicación */
+"NSLocationWhenInUseUsageDescription" = "Trimado uses your location only when you tap GPS, to work out the boat speed and compare it with the polar. Your location never leaves the phone.";

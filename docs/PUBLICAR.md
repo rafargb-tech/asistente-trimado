@@ -41,25 +41,24 @@ Si `com.soyrgb.trimado` no vale para tu cuenta, cámbialo antes de la primera su
 
 ## 2. iOS (App Store)
 
-1. `npm run ios` abre el proyecto en Xcode.
-2. Target **App** → *Signing & Capabilities*: marca *Automatically manage signing* y elige tu **Team**.
-3. En [App Store Connect](https://appstoreconnect.apple.com) → *Apps* → **+** → *New App*: plataforma iOS, nombre, idioma principal Español, el bundle ID de arriba y un SKU cualquiera (p. ej. `trimado`).
-4. En Xcode: destino *Any iOS Device (arm64)* → *Product* → *Archive* → *Distribute App* → *App Store Connect* → *Upload*.
-5. La build aparece en TestFlight en unos minutos. Pruébala en un iPhone (TestFlight interno no necesita revisión).
-6. Rellena la ficha (textos abajo), capturas, privacidad y envía a revisión.
+Necesitas un Mac con Xcode 16 o posterior y la cuenta del Apple Developer Program.
+
+1. `npm install` y `npm run sync`. Copian la app web (con las voces) dentro del proyecto de iOS. **Sin este paso, la app sale vacía.**
+2. `npm run ios` abre el proyecto en Xcode.
+3. Target **App** → *Signing & Capabilities*: marca *Automatically manage signing* y elige tu **Team**.
+4. En [App Store Connect](https://appstoreconnect.apple.com) → *Apps* → **+** → *New App*: plataforma iOS, nombre «Trimado: ajuste de velas», idioma principal Español (México), bundle ID `com.soyrgb.trimado` y SKU `trimado`.
+5. En Xcode: destino *Any iOS Device (arm64)* → *Product* → *Archive* → *Distribute App* → *App Store Connect* → *Upload*.
+6. La build aparece en TestFlight en unos minutos. Pruébala en un iPhone; la prueba interna no necesita revisión.
+7. Rellena la ficha con `store/app-store/FICHA-APP-STORE.md` (textos en tres idiomas, privacidad, edad, notas para el revisor) y sube las capturas de `store/app-store/capturas-iphone` y `capturas-ipad`. Después, envía a revisión.
 
 Ya resuelto en el proyecto:
-- Texto del permiso de ubicación (`NSLocationWhenInUseUsageDescription`).
+- Texto del permiso de ubicación en español, inglés y francés (`es.lproj`, `en.lproj`, `fr.lproj/InfoPlist.strings`).
+- Manifiesto de privacidad `PrivacyInfo.xcprivacy`: sin rastreo y sin datos recogidos.
 - Cifrado de exportación: `ITSAppUsesNonExemptEncryption = NO`, así que no pregunta nada al subir.
 - Icono de 1024 px sin transparencia y pantalla de arranque.
+- Versión 4.0, build 40.
 
-**Privacidad en App Store Connect** (*App Privacy*): «Data Not Collected». La ubicación se usa solo dentro del teléfono y no se envía a ningún sitio, así que según la definición de Apple no se «recoge».
-
-**iPad**: la app está marcada para iPhone y iPad. Apple pedirá capturas de iPad de 13". Si no queréis publicar en iPad, en Xcode → target App → *General* → *Supported Destinations* quitad iPad antes de archivar.
-
-**Notas para el revisor** (campo *App Review Information → Notes*), útil frente a la regla 4.2:
-
-> Trimado is an offline sail-trim assistant. It works without network. Native features: GPS speed over ground compared to the boat's polar (tap "GPS" next to the speed field), keep-screen-awake while sailing (phone icon at the top), read-aloud of the trim and checklists in Spanish, English and French with bundled offline neural voice recordings (speaker icon next to each title), haptic feedback on checklists. No account or login required.
+**iPad**: la app está marcada para iPhone y iPad, y las capturas de iPad de 13" ya están hechas. Si no queréis publicar en iPad, en Xcode → target App → *General* → *Supported Destinations* quitad iPad antes de archivar.
 
 ---
 

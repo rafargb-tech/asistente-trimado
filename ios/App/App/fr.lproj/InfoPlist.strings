@@ -1,0 +1,2 @@
+/* Texto del permiso de ubicación */
+"NSLocationWhenInUseUsageDescription" = "Trimado utilise ta position uniquement quand tu touches GPS, pour calculer la vitesse du bateau et la comparer à la polaire. Ta position ne quitte jamais le téléphone.";
